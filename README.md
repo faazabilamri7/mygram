@@ -1,7 +1,12 @@
-Faaza Bil Amri
+# GoGram (mygram)
 
-Golang 004
+Go REST API for a small social media app: users, photos, comments, and likes.
 
-Github Repo = <https://github.com/faazabilamri7/mygram>
+Built for the Hacktiv8 Go class (final assignment). Go + Gin + GORM + MySQL, JWT auth.
 
-API URL = <https://mygram-production-b061.up.railway.app/>
+```bash
+cp .env.example .env   # then set database credentials
+go run main.go
+```
+
+> Note: the old `.env` was committed here — its password and secret have been rotated and the file removed.
